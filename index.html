@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verity's Corner</title>
+
+  <meta property="og:title" content="Helloooooo!!! its me its verity" />
+  <meta property="og:description" content="she/her • add me on discord: viiiiictoria._10141" />
+  <meta name="theme-color" content="#7c5cff" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #16181d;
+      background-image: radial-gradient(#262a34 1px, transparent 1px);
+      background-size: 20px 20px;
+      color: #e4e6eb;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .blog-card {
+      background-color: #20232b;
+      border: 1px solid #303542;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 480px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      overflow: hidden;
+    }
+
+    /* i see you reading the code i love you */
+    .card-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid #2c313d;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+    }
+
+    .username {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .pronouns {
+      background-color: #2d3240;
+      color: #a8b1c7;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .card-body {
+      padding: 22px 20px;
+      line-height: 1.6;
+    }
+
+    .card-body h1 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .bio-text {
+      color: #cfd4df;
+      margin-bottom: 16px;
+      font-size: 1rem;
+    }
+
+    .music-player {
+      background-color: #181a20;
+      border: 1px solid #2e3340;
+      border-radius: 8px;
+      padding: 14px;
+      margin: 18px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .player-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .play-btn {
+      background-color: #7c5cff;
+      color: white;
+      border: none;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+
+    .play-btn:hover {
+      background-color: #6845f5;
+    }
+
+    .track-info {
+      overflow: hidden;
+    }
+
+    .track-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .track-sub {
+      font-size: 0.8rem;
+      color: #8c95aa;
+    }
+
+    .progress-bar {
+      width: 100%;
+      accent-color: #7c5cff;
+      cursor: pointer;
+      height: 4px;
+    }
+
+    .discord-box {
+      background-color: #282c37;
+      border: 1px dashed #4a5268;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .discord-text {
+      font-size: 0.9rem;
+      color: #e4e6eb;
+    }
+
+    .discord-tag {
+      font-weight: 700;
+      color: #8ea1e1;
+    }
+
+    .copy-btn {
+      background-color: #5865F2;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .copy-btn:hover {
+      background-color: #4752c4;
+    }
+
+    .card-footer {
+      padding: 12px 20px 16px;
+      border-top: 1px solid #2c313d;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: #8c95aa;
+    }
+
+    .tag {
+      background-color: #262a34;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="blog-card">
+    <div class="card-header">
+      <span class="username">@verity</span>
+      <span class="pronouns">she/her</span>
+    </div>
+
+    <div class="card-body">
+      <h1>Helloooooo!!!</h1>
+      <p class="bio-text">
+        its me its verity<br>
+        i uh i like uh stuff uh yeah uh okay uh
+      </p>
+
+      <div class="music-player">
+        <div class="player-top">
+          <button class="play-btn" id="playBtn" onclick="togglePlay()">▶</button>
+          <div class="track-info">
+            <div class="track-title">Castle in Hollywood</div>
+            <div class="track-sub" id="timeDisplay">0:00 / 0:00</div>
+          </div>
+        </div>
+        <input type="range" class="progress-bar" id="progressBar" value="0" min="0" max="100" oninput="seekAudio()">
+        <audio id="audioPlayer" src="song.mp3"></audio>
+      </div>
+
+      <div class="discord-box">
+        <div class="discord-text">
+          add me on discord to view my profile:<br>
+          <span class="discord-tag">viiiiictoria._10141</span>
+        </div>
+        <button class="copy-btn" id="copyBtn" onclick="copyDiscord()">Copy</button>
+      </div>
+    </div>
+
+    <div class="card-footer">
+      <span class="tag">#verity</span>
+      <span class="tag">#she/her</span>
+      <span class="tag">#dm me for more things haahaha</span>
+    </div>
+  </div>
+
+  <script>
+    const audio = document.getElementById('audioPlayer');
+    const playBtn = document.getElementById('playBtn');
+    const progressBar = document.getElementById('progressBar');
+    const timeDisplay = document.getElementById('timeDisplay');
+
+    function togglePlay() {
+      if (audio.paused) {
+        audio.play();
+        playBtn.textContent = '⏸';
+      } else {
+        audio.pause();
+        playBtn.textContent = '▶';
+      }
+    }
+
+    function formatTime(seconds) {
+      if (isNaN(seconds)) return "0:00";
+      const mins = Math.floor(seconds / 60);
+      const secs = Math.floor(seconds % 60);
+      return `${mins}:${secs < 10 ? '0' : ''}${secs}`;
+    }
+
+    audio.addEventListener('timeupdate', () => {
+      if (audio.duration) {
+        progressBar.value = (audio.currentTime / audio.duration) * 100;
+        timeDisplay.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
+      }
+    });
+
+    audio.addEventListener('loadedmetadata', () => {
+      timeDisplay.textContent = `0:00 / ${formatTime(audio.duration)}`;
+    });
+
+    audio.addEventListener('ended', () => {
+      playBtn.textContent = '▶';
+      progressBar.value = 0;
+    });
+
+    function seekAudio() {
+      if (audio.duration) {
+        audio.currentTime = (progressBar.value / 100) * audio.duration;
+      }
+    }
+
+    function copyDiscord() {
+      navigator.clipboard.writeText('viiiiictoria._10141');
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = 'Copied!';
+      setTimeout(() => { btn.textContent = 'Copy'; }, 2000);
+    }
+  </script>
+
+</body>
+</html>
