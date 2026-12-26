@@ -17,7 +17,7 @@
     }
 
     body {
-      background: linear-gradient(rgba(22, 24, 29, 0.55), rgba(22, 24, 29, 0.55)), url('bg.png') no-repeat center center fixed;
+      background: linear-gradient(rgba(22, 24, 29, 0.35), rgba(22, 24, 29, 0.35)), url('bg.png') no-repeat center center fixed;
       background-size: cover;
       color: #e4e6eb;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -29,19 +29,21 @@
     }
 
     .blog-card {
-      background-color: #20232b;
-      border: 1px solid #303542;
-      border-radius: 12px;
+      background: rgba(32, 35, 43, 0.65);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
       width: 100%;
       max-width: 480px;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.15);
       overflow: hidden;
     }
 
     /* i see you reading the code i love you */
     .card-header {
       padding: 14px 18px;
-      border-bottom: 1px solid #2c313d;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -54,8 +56,8 @@
     }
 
     .pronouns {
-      background-color: #2d3240;
-      color: #a8b1c7;
+      background: rgba(255, 255, 255, 0.1);
+      color: #e4e6eb;
       padding: 3px 10px;
       border-radius: 20px;
       font-size: 0.8rem;
@@ -74,15 +76,15 @@
     }
 
     .bio-text {
-      color: #cfd4df;
+      color: #e2e6ef;
       margin-bottom: 16px;
       font-size: 1rem;
     }
 
     .music-player {
-      background-color: #181a20;
-      border: 1px solid #2e3340;
-      border-radius: 8px;
+      background: rgba(20, 22, 28, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
       padding: 14px;
       margin: 18px 0;
       display: flex;
@@ -131,7 +133,7 @@
 
     .track-sub {
       font-size: 0.8rem;
-      color: #8c95aa;
+      color: #b4bccf;
     }
 
     .progress-bar {
@@ -142,9 +144,9 @@
     }
 
     .discord-box {
-      background-color: #282c37;
-      border: 1px dashed #4a5268;
-      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px dashed rgba(255, 255, 255, 0.22);
+      border-radius: 10px;
       padding: 12px 14px;
       margin-top: 14px;
       display: flex;
@@ -160,7 +162,7 @@
 
     .discord-tag {
       font-weight: 700;
-      color: #8ea1e1;
+      color: #a8b7f5;
     }
 
     .copy-btn {
@@ -182,16 +184,16 @@
 
     .card-footer {
       padding: 12px 20px 16px;
-      border-top: 1px solid #2c313d;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       font-size: 0.82rem;
-      color: #8c95aa;
+      color: #cfd5e3;
     }
 
     .tag {
-      background-color: #262a34;
+      background: rgba(255, 255, 255, 0.09);
       padding: 3px 8px;
       border-radius: 4px;
     }
